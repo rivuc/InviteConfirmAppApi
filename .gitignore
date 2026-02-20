@@ -1,0 +1,86 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## Visual Studio cache
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / VSCode (por si acaso)
+.idea/
+.vscode/
+
+## User-specific files
+*.rsuser
+*.userprefs
+
+## Build outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+## .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## ASP.NET
+wwwroot/lib/
+
+## Logs
+*.log
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Test results
+TestResults/
+*.trx
+*.coverage
+
+## Publish output
+publish/
+*.publish.xml
+
+## Azure
+PublishScripts/
+
+## Resharper
+_ReSharper*/
+*.DotSettings.user
+
+## DotCover
+*.dotCover
+
+## SQL Server local db
+*.mdf
+*.ldf
+
+## Generated files
+Generated_Code/
+
+## Backup
+*.bak
+
+## Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+
+## IIS Express
+.vs/
+IISExpress/
